@@ -1,4 +1,5 @@
-`{"intents":[
+```javascript
+{"intents":[
   { "tag": "saudacao",
     "patterns":["Ola","Opa","Oi", "tudo bem","como vai"],
     "responses": ["Oi","Olá"]
@@ -27,4 +28,5 @@
     "responses": ["As propostas para o PIPE Fase 1, Fase 2 e PIPE Invest são recebidas em fluxo contínuo durante todo o ano."]
   }
 ]
-}`
+}
+```
